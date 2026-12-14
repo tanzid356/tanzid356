@@ -80,7 +80,7 @@ An AI hackathon project exploring problem-solving and software development.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tanzid356&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tanzid356&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
@@ -90,23 +90,12 @@ An AI hackathon project exploring problem-solving and software development.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=tanzid356&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%"/>
+<img src="https://github-profile-trophy-reiyua-mirror.vercel.app/?username=tanzid356&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanzid356/tanzid356/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanzid356/tanzid356/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/tanzid356/tanzid356/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
 
 ---
 
@@ -144,5 +133,19 @@ An AI hackathon project exploring problem-solving and software development.
 ⭐ Thanks for visiting my GitHub Profile!
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=120&section=footer" width="100%"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanzid356/tanzid356/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanzid356/tanzid356/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/tanzid356/tanzid356/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
 
 </div>
