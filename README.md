@@ -1,10 +1,7 @@
-## Hi there 👋
-
-
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=220&section=header&text=Tanzid%20Ahmed&fontSize=50&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=220&section=header&text=Tanzid%20Rahman&fontSize=50&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
 # Hi there, I'm Tanzid Rahman 👋
 
@@ -19,11 +16,13 @@
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science & Engineering Student
-- 🏫 Bangladesh Army University of Engineering & Technology
+- 🏫 Bangladesh Army University of Engineering & Technology (BAUET)
 - 📚 Currently learning Java, DSA and Software Development
-- 🤖 Interested in Artificial Intelligence
+- 🤖 Passionate about Artificial Intelligence & Technology
 - 🚀 Exploring Hackathons and Open Source
-- 🌱 Always learning and building new projects
+- 💻 Building Projects and Improving Problem-Solving Skills
+- 🌱 Always learning and exploring new technologies
+- 📍 Bangladesh
 
 ---
 
@@ -31,19 +30,35 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,mysql,git,github,vscode,idea,figma&perline=5" />
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java&theme=dark" />
+
+### Database
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma&theme=dark" />
+
+### Operating Systems
+
+<img src="https://skillicons.dev/icons?i=apple,windows&theme=dark" />
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### Night Watch AI Hackathon
+### 🌙 Night Watch AI Hackathon
 
 An AI hackathon project exploring problem-solving and software development.
 
-[View Project](https://github.com/tanzid356/night-watch-ai-hackathon)
+<a href="https://github.com/tanzid356/night-watch-ai-hackathon">
+<img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 ---
 
@@ -56,6 +71,26 @@ An AI hackathon project exploring problem-solving and software development.
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanzid356&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=tanzid356&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 📈 GitHub Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tanzid356&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=tanzid356&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%"/>
 
 </div>
 
@@ -75,6 +110,17 @@ An AI hackathon project exploring problem-solving and software development.
 
 ---
 
+## 🎯 Current Focus
+
+- Java Programming
+- Data Structures & Algorithms
+- Database Management Systems
+- Artificial Intelligence
+- Software Development
+- Competitive Programming
+
+---
+
 ## 🌐 Connect With Me
 
 <div align="center">
@@ -85,9 +131,17 @@ An AI hackathon project exploring problem-solving and software development.
 
 </div>
 
+---
+
 <div align="center">
 
+### 💡 Developer Mindset
+
+"Every great developer was once a beginner."
+
 ### Learn. Build. Improve. Repeat.
+
+⭐ Thanks for visiting my GitHub Profile!
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=120&section=footer" width="100%"/>
 
