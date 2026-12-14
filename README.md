@@ -6,7 +6,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=220&section=header&text=Tanzid%20Ahmed&fontSize=50&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-# Hi there, I'm Tanzid Ahmed 👋
+# Hi there, I'm Tanzid Rahman 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+Software+Engineer;AI+%26+Technology+Enthusiast;Always+Learning+Something+New" />
 
